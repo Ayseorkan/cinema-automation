@@ -1,0 +1,40 @@
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\bin\Debug\Proje_Sinema.exe.config
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\bin\Debug\Proje_Sinema.exe
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\bin\Debug\Proje_Sinema.pdb
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.csprojAssemblyReference.cache
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.Properties.Resources.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.csproj.GenerateResource.cache
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.csproj.CoreCompileInputs.cache
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.exe
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.pdb
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmGirisler.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıGirisi.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıDetay.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmYoneticiGirisi.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıKayıt.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmYoneticiDetay.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmAnasayfa.resources
+C:\Users\aslı\source\repos\Proje_Sinema\Proje_Sinema\obj\Debug\Proje_Sinema.FrmBilgiDüzenleme.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\bin\Debug\Proje_Sinema.exe.config
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\bin\Debug\Proje_Sinema.exe
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\bin\Debug\Proje_Sinema.pdb
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.csprojAssemblyReference.cache
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmAnasayfa.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmBilgiDüzenleme.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmGirisler.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıDetay.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıGirisi.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmKullanıcıKayıt.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmYoneticiDetay.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmYoneticiGirisi.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.Properties.Resources.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.csproj.GenerateResource.cache
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.csproj.CoreCompileInputs.cache
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.exe
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.pdb
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmBiletSilme.resources
+C:\Users\aslı\Desktop\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.FrmSeansEkle.resources
+C:\Users\AYŞE ORKAN\Downloads\Proje_Sinema(DENEME)\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.csprojAssemblyReference.cache
+C:\Users\AYŞE ORKAN\Downloads\Proje_Sinema(DENEME)\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.exe
+C:\Users\AYŞE ORKAN\Downloads\Proje_Sinema(DENEME)\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.pdb
+C:\Users\AYŞE ORKAN\Downloads\Proje_Sinema(DENEME)\Proje_Sinema(DENEME)\Proje_Sinema\obj\Debug\Proje_Sinema.csproj.AssemblyReference.cache
